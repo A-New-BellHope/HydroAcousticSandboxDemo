@@ -32,7 +32,7 @@ The demo will then visualize the ocean floor topography for the selected region.
 Instruction for building on Windows using Unreal Engine 5.4:
 1. Clone the repository:
    ```bash
-   git clone []
+   git clone https://github.com/A-New-BellHope/HydroAcousticSandboxDemo.git
    ```
 2. Right click on the `HydroAcousticSandbox.uproject` file and select "Switch Unreal Engine version" to ensure it is set to Unreal Engine 5.4.
 3. Right click on the `HydroAcousticSandbox.uproject` file and select "Generate Visual Studio project files".
